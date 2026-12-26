@@ -1,0 +1,20 @@
+TuRNiX — Licença de software proprietário / Proprietary software license
+Copyright © 2026 Fussuma Company Dev’s. Todos os direitos reservados.
+
+PT-BR
+O acesso ao TuRNiX autoriza seu uso e instalação para a finalidade oferecida pelo aplicativo.
+Salvo autorização prévia e expressa do titular ou quando permitido por lei aplicável, é proibido copiar, modificar, redistribuir, sublicenciar, revender, publicar versões derivadas ou utilizar o código e a identidade visual proprietários para comercialização por terceiros.
+O usuário mantém o direito de acessar e exportar seus próprios dados.
+Componentes de terceiros permanecem sujeitos às respectivas licenças; a fonte Inter está licenciada sob a SIL Open Font License, disponível em fonts/INTER-OFL.txt.
+Esta licença não limita direitos irrenunciáveis previstos na legislação aplicável.
+
+EN
+Access to TuRNiX permits use and installation for its intended purpose.
+Except with prior express permission from the rights holder or as permitted by applicable law, copying, modification, redistribution, sublicensing, resale, publication of derivative versions and commercial exploitation of the proprietary code and visual identity by third parties are prohibited.
+Users retain the ability to access and export their own data.
+Third-party components remain subject to their respective licenses, including the SIL Open Font License for Inter (fonts/INTER-OFL.txt). Mandatory legal rights are not restricted.
+
+JA
+TuRNiX は提供された用途での利用およびインストールを許可します。
+権利者の事前の明示的な許可がある場合、または適用法で認められる場合を除き、独自のコードおよびデザインの複製、変更、再配布、再許諾、転売、派生版の公開、第三者による商用利用は禁止されています。
+利用者は自身のデータを閲覧・エクスポートできます。第三者のコンポーネントは各ライセンスに従います（Inter: fonts/INTER-OFL.txt）。法令上放棄できない権利は制限されません。
