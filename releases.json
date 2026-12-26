@@ -1,0 +1,8 @@
+[
+ {"version":"2.5.2","critical":false,"notes":[
+ ["Aviso de nova versão ao abrir ou voltar ao app.","Update alerts when opening or returning to the app.","起動時と再開時に更新を確認します。"],
+ ["Cópia local dos dados salvos antes de atualizar.","Local backup of saved data before updating.","更新前に保存済みデータを端末にバックアップします。"],
+ ["Histórico de versões em Configurações.","Version history in Settings.","設定から更新履歴を確認できます。"]]},
+ {"version":"2.5.1","critical":false,"notes":[["Correção para reabrir o app após o primeiro acesso.","Fixed reopening after the first visit.","初回利用後に再度開けない問題を修正しました。"]]},
+ {"version":"2.5.0","critical":false,"notes":[["Atalho de instalação e ajustes na previsão do tempo.","Install shortcut and weather improvements.","インストールボタンと天気表示の改善。"]]}
+]
