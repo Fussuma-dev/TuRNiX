@@ -577,3 +577,21 @@ button.installApp[hidden]{display:none!important}
 @media(max-width:700px){.monthbar #bulkModeToggleLabel{display:none}.monthbar .controls{flex:none}.monthbar h1{overflow-wrap:anywhere}.viewline .segment button{flex-direction:column;font-size:clamp(11px,3.2vw,14px);gap:4px;min-height:53px}.viewline #myColor{margin:4px 0}.viewline .segment button span{overflow-wrap:normal}}
 @media(max-width:380px){.monthbar{flex-wrap:wrap}.monthbar .controls{gap:3px;margin-left:auto}.monthbar h1{font-size:1rem}.viewline .segment button{padding-inline:1px}}
 @media(prefers-reduced-motion:reduce){.viewline .segment button{transition:none}}
+#movePanel{margin:12px 0;border:1px solid var(--edge);border-radius:15px;background:var(--tray);padding:12px}
+#movePanel summary{cursor:pointer;font-weight:700}
+#moveCurrent{display:inline-flex;align-items:center;gap:6px;margin:4px;font-size:.84em;color:var(--fg)}
+#moveCurrent:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--ban)}
+.moveRow{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px;padding:12px;margin:10px 0;background:var(--surface);border-radius:12px}
+.moveRow strong{grid-column:1/-1}
+.moveRow label{display:grid;gap:4px;font-size:.88em}
+.moveRow :is(input,select){width:100%;min-width:0;padding:8px 4px}
+.moveRow button{grid-column:1/-1;justify-self:end;font-size:.8em}
+#moveError{color:var(--fg);font-weight:700}
+#moveAdd{width:100%;color:var(--accent);margin:6px auto}
+#yearNum,.teamTag{white-space:normal;overflow-wrap:anywhere}
+#yearNum{font-size:clamp(13px,3.7vw,18px)}
+@media(max-width:390px){.moveRow{grid-template-columns:minmax(0,1fr)}}
+#movePanel summary{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+#moveCurrent{white-space:normal;overflow-wrap:anywhere;font-weight:600}
+#moveCurrent:before{flex:none}
+#movePanel summary:after{margin-inline-start:auto}
