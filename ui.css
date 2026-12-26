@@ -562,3 +562,18 @@ button.installApp[hidden]{display:none!important}
 #releaseCard button{width:100%;min-height:45px;margin-top:8px;background:#ffffff0a;color:white;border:1px solid #ffffff38;font-weight:700}
 #releaseCard #applyRelease{background:#ffda73;color:#18182e}#releaseCard [hidden]{display:none!important}
 #releaseHint{font-size:.9em;color:#d4d4e8;line-height:1.45}
+.viewline .segment{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.viewline .segment button{min-height:42px;gap:6px;line-height:1.15;padding:6px 3px;white-space:normal;transition:background-color .16s,box-shadow .16s}
+.viewline .segment button[aria-pressed=true]{box-shadow:inset 0 -2px var(--accent),0 2px 6px #08051613}
+.viewline .segment .ic{width:17px;height:17px;flex:none}
+#yearOpen .ic{color:var(--ban);filter:drop-shadow(0 1px 1px #08051680)}
+#yearNum{text-align:center;overflow-wrap:anywhere}
+#yearNum:before{content:'';display:inline-block;width:.65em;height:.65em;background:var(--ban);border-radius:50%;margin-inline-end:6px;box-shadow:0 0 0 1px #8886}
+.miniMonth [aria-current=date]{outline:2px solid #ffca46;outline-offset:-1px;box-shadow:inset 0 0 0 2px #573500;font-weight:850}
+#miniYear .miniMonth{align-items:stretch;grid-auto-rows:max-content}
+.extraActions{grid-template-columns:1fr}
+.monthbar #bulkModeToggle{display:inline-flex;align-items:center;justify-content:center;width:auto;min-width:36px;padding:6px;gap:5px}
+.monthbar #bulkModeToggle[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+@media(max-width:700px){.monthbar #bulkModeToggleLabel{display:none}.monthbar .controls{flex:none}.monthbar h1{overflow-wrap:anywhere}.viewline .segment button{flex-direction:column;font-size:clamp(11px,3.2vw,14px);gap:4px;min-height:53px}.viewline #myColor{margin:4px 0}.viewline .segment button span{overflow-wrap:normal}}
+@media(max-width:380px){.monthbar{flex-wrap:wrap}.monthbar .controls{gap:3px;margin-left:auto}.monthbar h1{font-size:1rem}.viewline .segment button{padding-inline:1px}}
+@media(prefers-reduced-motion:reduce){.viewline .segment button{transition:none}}

@@ -1,4 +1,8 @@
 [
+ {"version":"2.5.3","critical":false,"notes":[
+ ["Anual fica ao lado de Meu BAN e Todos os BANs e mostra apenas o grupo selecionado.","Year is next to My Ban and All Bans and shows only the selected team.","「年間」では現在選択している班のシフトだけを表示します。"],
+ ["Hoje aparece com contorno dourado no ano. Toque em um mês para abri-lo.","Today has a gold outline in the year view. Tap a month to open it.","本日は金色の枠で表示されます。月をタップすると月間表示に移ります。"],
+ ["A seleção de vários dias fica ao lado de Hoje.","Multi-day selection is next to Today.","複数日選択は「今日」の隣に移動しました。"]]},
  {"version":"2.5.2","critical":false,"notes":[
  ["Aviso de nova versão ao abrir ou voltar ao app.","Update alerts when opening or returning to the app.","起動時と再開時に更新を確認します。"],
  ["Cópia local dos dados salvos antes de atualizar.","Local backup of saved data before updating.","更新前に保存済みデータを端末にバックアップします。"],
