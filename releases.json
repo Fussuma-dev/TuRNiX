@@ -1,4 +1,8 @@
 [
+ {"version":"2.5.5","critical":false,"notes":[
+ ["Feriados japoneses marcados no mês e no cabeçalho do dia.","Japanese holidays marked on the calendar and in today’s greeting.","日本の祝日をカレンダーと当日のヘッダーに表示します。"],
+ ["Hoje tem destaque dourado, mesmo quando você seleciona outra data.","Today stays highlighted in gold when you select another day.","別の日を選んでも本日はゴールドで表示されます。"],
+ ["O calendário ajusta a altura das semanas à tela do celular.","Calendar rows adapt to your phone screen.","スマートフォンの画面に合わせて週の高さを調整します。"]]},
  {"version":"2.5.4","critical":false,"notes":[
  ["Em Ajustes, registre as transferências de BAN pela data de início. Edite o histórico e salve para confirmar.","In Settings, add or edit dated team transfers and save to confirm.","設定で異動の開始日と班を登録・編集し、保存してください。"],
  ["Meu BAN e as previsões seguem a equipe de cada dia. Salários confirmados, alterações manuais e Yukio ficam no perfil original.","My Ban and estimates follow your team for each date. Saved pay, manual edits and leave stay with your original profile.","自分の班と予測は各日の所属班に従います。確定給与、手動変更、有給は元のプロフィールに残ります。"]]},

@@ -595,3 +595,63 @@ button.installApp[hidden]{display:none!important}
 #moveCurrent{white-space:normal;overflow-wrap:anywhere;font-weight:600}
 #moveCurrent:before{flex:none}
 #movePanel summary:after{margin-inline-start:auto}
+/* Keep the current date distinct from the date selected for editing. */
+.day[aria-current=date]{border-color:#a06300;box-shadow:inset 0 0 0 2px #ffcb52,0 0 0 1px #e6a328,0 2px 8px #e8a52747;z-index:1}
+.day[aria-current=date]::before{display:none}
+.day[aria-current=date] b{background:linear-gradient(#fff1a4,#ffc94e);color:#332000;line-height:1.12;padding:1px 5px;min-width:1.65em;border-radius:999px;font-weight:850;box-shadow:0 1px 2px #24110433}
+.day[aria-current=date][aria-pressed=true]{box-shadow:inset 0 0 0 2px #ffcb52,0 0 0 1px var(--surface),0 0 0 2px var(--accent)}
+@media screen and (max-width:880px){
+ body:has(#calendarPage.active):not(.settings) .rail{height:clamp(46px,7dvh,60px)}
+ body:has(#calendarPage.active):not(.settings) .wrap{padding-top:clamp(5px,1dvh,10px)}
+ body:has(#calendarPage.active):not(.settings) .tab{min-height:clamp(48px,7.5dvh,64px);padding:5px 2px;gap:3px}
+ body:has(#calendarPage.active):not(.settings) .tab .ic{width:20px;height:20px}
+ #calendarPage{gap:clamp(6px,1dvh,12px)}
+ #greeting .sky{min-height:clamp(84px,14dvh,142px);padding:clamp(6px,1.2dvh,14px) clamp(11px,3.7vw,18px)}
+ #greeting .heroText{width:100%;display:grid;grid-template-columns:1fr auto;align-items:center;line-height:1.2;row-gap:2px}
+ #greeting .leaveGreeting{display:contents}
+ #greeting #helloName{grid-column:1;font-size:min(1rem,18px);white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+ #greeting #wx{grid-area:1/2/3/3;align-self:start;padding:5px 8px;font-size:min(.8rem,14px);min-height:31px;max-width:42vw;white-space:normal;line-height:1.15}
+ #greeting #clockTime{grid-column:1;margin:0;font-size:clamp(24px,4.2dvh,36px);line-height:1.1}
+ #greeting #clockDate,#greeting #helloDetail{grid-column:1/-1;font-size:min(.8rem,14px);line-height:1.18;margin:0}
+ #greeting .hero-stats{padding:5px 0;grid-template-columns:1fr 1.12fr}
+ #greeting .hero-stats>*{line-height:1.18;gap:5px;padding:0 4px}
+ #greeting .hero-stats button{min-height:34px}
+ #greeting .hero-stats b{font-size:min(.92rem,16px)}
+ #greeting .hero-stats span span,#greeting .hero-stats div span,#leaveNext{font-size:min(.77rem,13px)}
+ #calendarPage .monthPanel{padding:clamp(7px,1.3dvh,13px) clamp(8px,2.6vw,14px)}
+ .monthbar .controls button,.monthbar #bulkModeToggle{min-height:36px;padding-block:4px}
+ .monthbar h1{font-size:clamp(16px,4.6vw,22px)}
+ .monthPanel .viewline{margin-top:clamp(4px,.95dvh,10px)}
+ .viewline .segment{padding:3px}
+ .viewline .segment button{min-height:36px;padding:4px 2px;gap:4px;flex-direction:row;font-size:clamp(11px,3.2vw,14px)}
+ .viewline .segment .ic{width:15px;height:15px}
+ .group-tabs{margin-top:5px}
+ .group-tabs button{min-height:32px;padding:4px 2px}
+ .monthPanel .week{margin:6px 0 5px;font-size:12px;line-height:1.2}
+ .monthPanel .days,.monthPanel .week{gap:clamp(4px,1.2vw,7px)}
+ .monthPanel .day{height:var(--date-height,44px);min-height:0;line-height:1.05;padding:0;gap:2px;font-size:min(1.02rem,18px)}
+ .monthPanel .day .ic{height:clamp(11px,calc(var(--date-height,44px) - 26px),17px);width:16px}
+ .monthPanel .legend{margin-top:9px;gap:4px;line-height:1.25}
+ .monthPanel .legend span{font-size:min(.75rem,13px)}
+ .days.tight .day{font-size:15px;gap:1px}
+ .days.tight .day b{padding-block:0}
+ .days.tiny .day{flex-direction:row;gap:2px;font-size:14px}
+ .days.tiny .day .ic{width:11px;height:11px}
+ .days.tiny .day[aria-current=date] b{min-width:0;padding:1px 2px}
+}
+@media screen and (max-width:880px) and (max-height:680px){
+ #greeting .sky{padding-block:6px;min-height:76px}
+ #greeting #helloDetail{grid-area:3/2/4/3;justify-self:end;text-align:right;text-shadow:0 1px 3px #120f33,0 0 6px #120f33}
+ #greeting #clockDate{grid-column:1}
+ #greeting #clockDate,#greeting #helloDetail{font-size:12px}
+ #greeting .hero-stats{padding:3px 0}
+ .monthPanel .week{margin:4px 0}
+ .monthbar{flex-wrap:nowrap}
+ .monthbar h1{font-size:15px}
+ .viewline .segment button{min-height:33px}
+}
+@media screen and (max-width:380px){#viewAllBans .ic{display:none}.monthPanel .monthbar h1{font-size:15px}}
+.day .jpFlag{position:absolute;top:3px;left:2px;width:10px;height:7px;background:radial-gradient(circle,#bd123b 0 2px,#fff 2.3px);box-shadow:0 0 0 1px #20204030;border-radius:1px;pointer-events:none}
+.days.tight .jpFlag,.day[aria-current=date] .jpFlag{width:8px;height:6px;top:2px;left:1px;background:radial-gradient(circle,#bd123b 0 1.5px,#fff 1.9px)}
+#greeting #helloDetail.holidayNotice{grid-area:auto/1/auto/-1;justify-self:start;text-align:left;font-weight:700;color:#fff1bb;background:#171338c9;border-radius:6px;padding:2px 6px;line-height:1.18}
+#greeting .heroText:has(.holidayNotice) #clockDate{grid-column:1/-1}
