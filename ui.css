@@ -697,3 +697,13 @@ button.installApp[hidden]{display:none!important}
 #agendaForm .alertOptions label,.alertOptions label{display:flex;gap:6px;align-items:center;font-size:.85rem;padding:6px;border:1px solid var(--edge);border-radius:10px;margin:0}
 #agendaForm .alertOptions input[type=checkbox],.alertOptions input[type=checkbox]{min-height:17px;width:17px;height:17px;margin:0;accent-color:#7247df}
 #agendaRemind summary{padding:2px;min-height:36px}
+@media screen and (max-width:880px) and (max-height:610px){
+ .monthPanel .days{row-gap:3px}
+ .monthPanel .week{margin:3px 0}
+ .monthPanel .viewline,.monthPanel .group-tabs{margin-top:3px}
+ #greeting .heroText{row-gap:1px}
+ #greeting .hero-stats{padding:2px 0}
+ .days.tiny .agendaMark{bottom:1px;right:1px;width:5px;height:5px}
+ .days.tiny .day{gap:1px}
+ .days.tiny .day[aria-current=date] b{padding-inline:1px}
+}
