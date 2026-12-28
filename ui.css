@@ -651,7 +651,49 @@ button.installApp[hidden]{display:none!important}
  .viewline .segment button{min-height:33px}
 }
 @media screen and (max-width:380px){#viewAllBans .ic{display:none}.monthPanel .monthbar h1{font-size:15px}}
-.day .jpFlag{position:absolute;top:3px;left:2px;width:10px;height:7px;background:radial-gradient(circle,#bd123b 0 2px,#fff 2.3px);box-shadow:0 0 0 1px #20204030;border-radius:1px;pointer-events:none}
-.days.tight .jpFlag,.day[aria-current=date] .jpFlag{width:8px;height:6px;top:2px;left:1px;background:radial-gradient(circle,#bd123b 0 1.5px,#fff 1.9px)}
 #greeting #helloDetail.holidayNotice{grid-area:auto/1/auto/-1;justify-self:start;text-align:left;font-weight:700;color:#fff1bb;background:#171338c9;border-radius:6px;padding:2px 6px;line-height:1.18}
 #greeting .heroText:has(.holidayNotice) #clockDate{grid-column:1/-1}
+.day.holiday:not(.other){border-color:#ff5363;box-shadow:0 0 7px #ff203cba,inset 0 0 10px #ff243863,inset 0 0 0 1px #ff4056}
+.day.holiday b{color:#ff626e;font-weight:800}
+.day.holiday:is([data-type=off],[data-type=paid]) b,[data-theme=light] .day.holiday b{color:#c4072a}
+.day.holiday[data-type=night] b{background:#91122e;color:white;border-radius:12px;padding:1px 6px}
+.day.holiday[aria-current=date] b{background:#ffda63;color:#9d001b}
+.day[aria-current=date]:not(.holiday){box-shadow:0 0 5px #ffac264d;border-color:#da971c}
+.day .orbit{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;fill:none;stroke-linecap:round}
+.orbit rect{x:1px;y:1px;width:calc(100% - 2px);height:calc(100% - 2px);stroke:#ffca31;stroke-width:2.6;stroke-dasharray:27 73;filter:drop-shadow(0 0 2px #ffad00);animation:goldRound 3s linear infinite}
+.orbit rect+rect{stroke:#ffffcf;stroke-dasharray:7 93;stroke-width:3}
+@keyframes goldRound{to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){.orbit rect{stroke-dasharray:none}.orbit rect+rect{display:none}}
+#firstLanguage{display:flex;gap:3px;padding:3px;border-radius:14px;background:var(--bg);border:1px solid var(--edge);margin:0 auto 13px}
+#firstLanguage button{flex:1;min-width:0;border:0;background:transparent;color:var(--muted);border-radius:10px;min-height:41px;font-size:clamp(12px,3.6vw,15px);padding:3px}
+#firstLanguage button[aria-pressed=true]{color:white;background:#6541cc;font-weight:700}
+@media(max-height:710px){#welcomeScreen .welcome-card{padding:10px 12px}#welcomeScreen .welcome-stage,#welcomeScreen .art{height:24dvh}.welcome-features{margin:9px auto}#firstLanguage{margin-bottom:8px}}
+.agendaMark,#agendaSummary:before{content:'';width:8px;height:8px;background:#a855f7;border-radius:50%;box-shadow:0 0 0 1px white,0 0 5px #8a27ff;flex:none}
+.agendaMark{position:absolute;bottom:4px;right:4px;width:6px;height:6px}
+#agendaPanel{margin-top:12px;border:1px solid var(--edge);border-radius:14px;padding:0 12px}
+#agendaForm,#agendaForm label{display:grid;gap:6px;min-width:0}
+#agendaForm{gap:10px;padding-bottom:12px}
+#agendaForm :is(input,textarea){min-width:0;width:100%;padding:9px;background:var(--bg);color:inherit;font:inherit}
+#agendaSave{background:#6541cc;color:white;justify-content:center}
+#agendaList>div{display:flex;gap:6px;margin-bottom:9px}
+#agendaList button:first-child{flex:1;min-width:0;overflow-wrap:anywhere;text-align:left}
+#agendaForm label{margin:0;gap:2px}#agendaForm{gap:7px}#agendaForm :is(input,textarea){margin:0;padding:6px}#agendaForm textarea{min-height:54px;height:54px}#agendaSummary{min-height:44px;padding-block:6px}
+#serviceCard{width:100%;max-width:590px;margin:16px auto 0;position:relative;overflow:hidden;gap:13px;padding:16px 14px;text-align:left;border:1px solid #bc954a;border-radius:18px;color:#ffdc84;background:linear-gradient(115deg,#322a20,#181820 60%,#29241e)}
+#serviceCard strong{letter-spacing:.12em;font-size:1rem}
+#serviceCard small{display:block;font-size:.8rem;line-height:1.5;color:#f7eddb;margin-top:3px}
+#serviceCard>span:last-child{margin-left:auto;font-size:26px}
+#serviceCard:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 40%,#fff6ca24,transparent 60%);animation:serviceLight 13s infinite}
+@keyframes serviceLight{0%,83%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.setup-required #serviceCard,.bulk #serviceCard{display:none}
+:is(#serviceDialog,#serviceInvite)>*{margin-top:11px;width:100%;justify-content:center}
+#serviceDialog a:not([hidden]){display:flex;border-radius:12px;padding:13px 5px;background:#24202a;color:#ffdb88;font-weight:650;overflow-wrap:anywhere;text-align:center}
+#serviceVisit{background:#ffdb88;color:#191522}
+@media print{#serviceCard{display:none}}
+#docForm,#docList{display:grid;gap:10px;margin-top:12px}
+#docList>div{display:flex;gap:5px}#docList button{overflow-wrap:anywhere;min-width:0}#docList button:first-child{flex:1}
+#docSave{background:#6347cc;color:white;justify-content:center}
+#docForm>label input,#docOpen,#docBell{width:100%;margin:6px 0}
+.alertOptions{display:flex;flex-wrap:wrap;gap:6px}
+#agendaForm .alertOptions label,.alertOptions label{display:flex;gap:6px;align-items:center;font-size:.85rem;padding:6px;border:1px solid var(--edge);border-radius:10px;margin:0}
+#agendaForm .alertOptions input[type=checkbox],.alertOptions input[type=checkbox]{min-height:17px;width:17px;height:17px;margin:0;accent-color:#7247df}
+#agendaRemind summary{padding:2px;min-height:36px}
