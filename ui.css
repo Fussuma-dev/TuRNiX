@@ -707,3 +707,17 @@ button.installApp[hidden]{display:none!important}
  .days.tiny .day{gap:1px}
  .days.tiny .day[aria-current=date] b{padding-inline:1px}
 }
+
+/* Inline document selector: no native suggestion popup or keyboard for presets. */
+#docPicker{display:grid;gap:6px;min-width:0}
+#docTypeToggle{display:flex;justify-content:space-between;align-items:center;text-align:start;width:100%;min-height:44px;gap:10px;white-space:normal;overflow-wrap:anywhere}
+#docKinds:not([hidden]){display:grid;gap:4px;padding:5px;border:1px solid currentColor;border-radius:10px}
+#docKinds button{min-height:44px;justify-content:flex-start;text-align:start;white-space:normal;overflow-wrap:anywhere;width:100%}
+#docCustomLabel:not([hidden]){display:grid;gap:5px}
+#docCustomLabel input{width:100%;min-width:0}
+#docTypeToggle[aria-invalid=true]{outline:2px solid #e55252}
+
+#docDialog .between{align-items:flex-start;gap:8px}
+#docHeading{min-width:0;overflow-wrap:normal}
+#docClose{flex:0 0 44px;width:44px;height:44px;min-width:44px;padding:0;display:grid;place-items:center;font-size:25px;line-height:1}
+#docKinds:not([hidden]){border-color:var(--edge);background:var(--soft)}
