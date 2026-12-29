@@ -927,7 +927,7 @@ body:has(#morePage.active) #serviceCard{margin-top:4px}
 .pauseScene .shikiFx i,.pauseScene .shikiFx:before{animation-play-state:paused}
 /* Sunday-first compact calendar */
 @media screen and (max-width:880px){
- :root[data-shiki]:not([data-shiki=classic]) body:has(#calendarPage.active) header{aspect-ratio:405/154;max-height:19dvh;--scene:url(./shiki.webp) center var(--pos)/100% 406% no-repeat}
+ :root[data-shiki]:not([data-shiki=classic]) body:has(#calendarPage.active) header{aspect-ratio:405/154;max-height:19dvh}
  #days .day{height:var(--date-height,44px);gap:1px}
  #days:not(.tiny) .day{font-size:min(.97rem,17px)}
  #days:not(.tiny) .day .ic{height:clamp(11px,calc(var(--date-height,44px) - 22px),14px);width:14px}
@@ -954,3 +954,125 @@ body:has(#morePage.active) #serviceCard{margin-top:4px}
 #greeting #clockTime{background:color-mix(in srgb,var(--surface) 50%,transparent);padding:4px 7px 4px 10px;border-radius:0 10px 10px 0}
 .shift-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
 .shift-actions :is(#setBaito,#bulkSetBaito){grid-column:1/-1;flex-direction:row;min-height:42px}
+@font-face{font-family:K;src:url(./condensed.ttf);font-weight:100 900}
+:root[data-theme=dark]{--bg:#100f0e;--surface:#151310;--soft:#2e211c;--fg:#fff3da;--accent:#ff5935;--muted:#dbcdb7;--edge:#887f70;--line:#726958;--btn:#211c19;--top:#100f0e}
+body,button,select,h1,b,strong,time,#days .day,#greeting #helloName,#greeting #clockTime{font-family:K,sans-serif!important;letter-spacing:.01em!important}
+.rail .tools{background:#120f0bea}
+#greeting .sky{border:none;border-radius:0;background:transparent;margin:0;padding:0 2px 5px}
+#greeting #clockTime{background:none;border-radius:0;font-size:32px}
+#greeting #helloName{font-size:22px}
+#greeting #wx{color:var(--muted);font-size:16px;min-height:25px}
+#shiftNow{font-size:17px}
+#days .day[data-type]:not(.other){border:0;background:none;box-shadow:none;color:var(--fg);gap:2px}
+#days .day[data-type=day]{--ink:#ffcd54}
+#days .day[data-type=night]{--ink:#fff3da}
+#days .day[data-type=off]{--ink:#cfc0a9}
+#days .day[data-type=paid]{--ink:#69d69a}
+#days .day:not(.other) b{font-size:18px}
+#days .day[data-type][aria-current=date]{box-shadow:inset 0 0 0 1px #daa632}
+#days .day[aria-current=date] b{color:#ffda70;background:none}
+#days .day .ic{height:15px!important;width:15px!important}
+.monthPanel .week{font-size:13px}
+.monthPanel .legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 13px;padding:9px 0 0;border-top:1px solid var(--line)}
+.legend span{font-size:14px!important}
+.legend .ic{height:14px;width:14px}
+#monthLabel{font-size:23px}
+.tabs{background:#100f0e;border-top:1px solid #877c68}
+.tabs .tab{font-size:14px}
+#days .day[data-type].holiday:not(.other):not([aria-current]) b{color:#ff6553;text-shadow:none}
+.legend .redRing i{background:#ff6553!important;border:none;border-radius:2px}
+#shiftNow .ic:first-child{color:var(--fg)}
+#greeting #clockTime{background:transparent!important}
+.monthPanel .legend{padding-bottom:12px}
+#days .day[data-type=off] .ic{stroke-width:1.6}
+#netTotal,#annualRows .money>b{font-size:clamp(29px,11vw,49px)!important}
+footer a{color:var(--muted)}
+#serviceDialog{background:var(--bg);border:1px solid var(--edge)}
+.vrow{display:flex;align-items:center;gap:13px;border-bottom:1px solid var(--edge);height:53px;font-size:19px}
+.vrow small{margin-left:auto;color:var(--muted)}
+.vrow .ic{width:21px;height:21px}
+.vrow:after{content:'›';font-size:23px}
+.vred{background:#bc3419;color:#fff6e2;border:none;font-size:18px;width:100%;margin:18px 0 6px;min-height:47px}
+#salaryPage details,#serviceCard{background:none;border:none;border-bottom:1px solid var(--line);border-radius:0}
+#earnNav button{background:none;border-radius:0;border-bottom:1px solid var(--line)}
+#earnNav button.active{border-bottom:2px solid var(--accent)}
+/* Vintage */
+:root[data-theme=dark][data-shiki]{--bg:#100f0e;--surface:#151310;--soft:#2e211c;--fg:#fff3da;--accent:#ff5935;--muted:#dbcdb7;--edge:#887f70;--line:#726958;--btn:#211c19;--top:#100f0e;--tray:#211c19;--deep:#ad3013;--glow:#ff7549}
+:root[data-theme=light][data-shiki]{--bg:#fcf6e9;--surface:#fffcf6;--soft:#f3dcc9;--fg:#211911;--muted:#604a37;--accent:#a32e15;--tray:#f8ebd9;--top:#fbf2e4;--deep:#a32e15;--glow:#ff7549;--btn:#fcf3e3;--line:#cebea9;--edge:#998671}
+.tabs{background:var(--bg)}
+#days .day.other{opacity:.26}
+#days .day[data-type]:not(.other){background:transparent!important;border:0!important;box-shadow:none!important}
+#days .day[data-type][aria-current=date]:not(.other){box-shadow:inset 0 0 0 1px #d7a33a!important}
+#days .day[data-type].holiday b{color:#ff6956}
+[data-theme=light] #days .day[aria-current=date] b{color:#805200}
+[data-theme=light] #days .day.holiday b{color:#ac2017}
+#days .orbit rect{stroke-width:1.8;filter:drop-shadow(0 0 1px #edba3e)}
+#days .day[aria-pressed=true]:not([aria-current]){outline:1px solid var(--edge)}
+#days.tight .day:not(.other) b{font-size:15px}
+#days.tiny .day:not(.other) b{font-size:14px}
+#days.tiny .day .ic{width:11px!important;height:11px!important}
+#days .day.soon .agendaMark{box-shadow:0 0 0 2px var(--bg),0 0 0 3px #ff7364}
+#legendSwitch{font:inherit;color:var(--muted);font-size:.85rem;min-height:30px;border:0;background:none;padding:2px 6px;margin:0 auto;display:flex}
+#legendSwitch[aria-expanded=true] .ic{transform:rotate(90deg)}
+#legendSwitch .ic{height:13px}
+#shiftTip{display:flex;align-items:center;justify-content:space-between;gap:4px;background:none;color:var(--muted);border:0;border-top:1px solid var(--line);border-radius:0;width:100%;font-size:.94rem;min-height:29px;padding:2px}
+#shiftTip span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#shiftTip small{color:var(--accent);letter-spacing:.06em}
+#shiftTip:disabled{opacity:1}
+#periodProgress{width:100%;height:5px;accent-color:var(--accent)}
+#deltaPay{display:flex;justify-content:space-between;gap:10px;font-size:1rem}
+#periodNote{font-size:.9rem;color:var(--muted)}
+.yearBars span:last-child:before{background:var(--fg)}
+.yearBars span.current:before{background:var(--accent)}
+#planList .soon{border-left:3px solid var(--accent);padding-left:9px}
+#settingsNav{margin:10px 0 18px}
+#settingsNav .navrow,#serviceList .navrow{min-height:44px;padding-block:6px}
+#serviceList .navrow[aria-pressed=true]{color:var(--accent)}
+#serviceDialog #serviceCall{background:var(--tray);color:var(--fg)}
+#serviceDialog #serviceChoice{position:absolute;clip-path:inset(50%);width:1px;height:1px;padding:0;min-height:1px;margin:0;border:0}
+#serviceDialog #quote{margin-top:12px}
+#serviceDialog:before{background-size:309.6% 1015%;aspect-ratio:405/134;background-position:50% 56.2%}
+#serviceDialog a[hidden],#serviceDialog button[hidden],#settingsNav[hidden],.monthPanel .legend[hidden]{display:none!important}
+#calendarPage .legend .ic{flex:none}
+@media(max-width:880px){
+ :root[data-shiki] body header{--scene:var(--panorama) var(--scene-pos,1% .4%)/309.6% 1015% no-repeat;aspect-ratio:405/134!important;background:var(--scene)!important}
+ body[data-screen=salaryPage] header{--scene-pos:50% .4%}
+ body[data-screen=annualPage] header{--scene-pos:99% .4%}
+ body[data-screen=plansPage] header{--scene-pos:1% 56.2%}
+ body[data-screen=morePage] header,body.settings.settings header{--scene-pos:99% 56.2%}
+ :root[data-shiki] body header .rail .logo{opacity:0!important}
+ header .shikiFx{background:linear-gradient(110deg,var(--wash),transparent 62%);mix-blend-mode:screen}
+}
+[data-shiki=spring]{--wash:#ff88b02b}
+[data-shiki=summer]{--wash:#69dbdf23}
+[data-shiki=autumn]{--wash:#ff783830}
+[data-shiki=winter]{--wash:#94c4ff33}
+@media(min-width:881px){
+ #greeting .shikiFx,.monthly .shikiFx,.yearly .shikiFx,#plansPage .shikiFx,#morePage .shikiFx{background:var(--panorama) var(--scene-pos,1% .4%)/309.6% 1015%}
+ .monthly{--scene-pos:50% .4%}.yearly{--scene-pos:99% .4%}#plansPage{--scene-pos:1% 56.2%}#morePage{--scene-pos:99% 56.2%}
+}
+@media(max-height:740px){#shiftTip{font-size:.85rem;min-height:25px}#greeting #clockTime{font-size:25px}#greeting #helloName{font-size:18px}}
+@media(prefers-reduced-motion:no-preference){@keyframes enterInk{from{opacity:.55}to{opacity:1}}.tabpage.active{animation:enterInk .25s ease-out}}
+#shiftTip[hidden]{display:none!important}
+#shiftLegend [data-type=day] .ic{color:#ffcd54}
+#shiftLegend [data-type=paid] .ic{color:#69d69a}
+#shiftLegend [data-type=baito] .ic{color:#ff9a45}
+[data-theme=light] #shiftLegend [data-type] .ic{color:var(--tone)}
+@media(prefers-reduced-motion:no-preference){.money>b{animation:enterInk .35s ease-out}}
+#serviceDialog #serviceChoice{pointer-events:none}
+#serviceDialog #serviceList button{width:100%}
+#settingsNav button{min-height:40px}
+#days .day.other{opacity:.38;color:var(--muted)}
+#days .day.other[aria-pressed=true]{opacity:1}
+#shiftLegend span{white-space:nowrap}
+#shiftLegend{padding-bottom:4px}
+#days .day:focus-visible{outline:2px solid var(--accent)}
+[data-theme=light] #days .day[data-type=night] .ic{color:#503a60}
+[data-theme=light] #days .day[data-type=day] .ic{color:#995400}
+[data-theme=light] #days .day[data-type=off] .ic{color:#59514a}
+[data-theme=light] #days .day[data-type=paid] .ic{color:#096842}
+#shiftLegend span{display:flex;align-items:center;gap:4px}
+#settingsNav button:focus-visible,#serviceList button:focus-visible{outline:2px solid var(--accent)}
+#shiftTip span{min-width:0}
+#quote{min-height:44px}
+@media(max-height:720px) and (max-width:880px){#greeting #wx{min-height:22px}#greeting .sky{margin-bottom:0;padding-bottom:1px}}
