@@ -925,3 +925,30 @@ body:has(#morePage.active) #serviceCard{margin-top:4px}
 @keyframes shikiFall{0%{transform:translateY(0) rotate(0);opacity:0}25%{transform:translate(var(--drift),10cqw) rotate(95deg);opacity:.95}66%{transform:translate(0,24cqw) rotate(236deg);opacity:.87}100%{transform:translate(var(--drift),38cqw) rotate(365deg);opacity:.1}}
 .shikiFx{container-type:inline-size}
 .pauseScene .shikiFx i,.pauseScene .shikiFx:before{animation-play-state:paused}
+/* Sunday-first compact calendar */
+@media screen and (max-width:880px){
+ :root[data-shiki]:not([data-shiki=classic]) body:has(#calendarPage.active) header{aspect-ratio:405/154;max-height:19dvh;--scene:url(./shiki.webp) center var(--pos)/100% 406% no-repeat}
+ #days .day{height:var(--date-height,44px);gap:1px}
+ #days:not(.tiny) .day{font-size:min(.97rem,17px)}
+ #days:not(.tiny) .day .ic{height:clamp(11px,calc(var(--date-height,44px) - 22px),14px);width:14px}
+ .monthPanel .week{margin:5px 0}
+ .monthPanel #days{row-gap:4px}
+}
+@media screen and (min-width:881px){
+ #days{min-height:0;flex:0 0 auto;grid-auto-rows:54px}
+ #days .day{min-height:0;height:54px;padding:1px;gap:2px}
+ #greeting .shikiFx{aspect-ratio:405/150}
+}
+#greeting .sky{background:linear-gradient(110deg,var(--soft),var(--surface));border:1px solid var(--edge);border-radius:14px;padding:9px 12px;margin:3px 0 6px}
+#greeting .sky .art{background:none}
+#greeting .sky canvas{opacity:.78}
+#greeting .heroText{column-gap:6px;grid-template-columns:minmax(0,1fr) auto}
+#greeting #wx{color:var(--accent);font-weight:700;font-size:clamp(14px,3.9vw,17px);min-height:32px;max-width:100%;text-align:left;line-height:1.2}
+#greeting #clockTime{font-size:clamp(25px,7.5vw,36px)}
+#greeting #helloName{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;max-width:100%}
+@media(max-height:740px) and (max-width:880px){
+ :root[data-shiki]:not([data-shiki=classic]) body:has(#calendarPage.active) header{max-height:16dvh}
+ #greeting .sky{padding:4px 8px;margin:2px 0}
+ #greeting #wx{min-height:26px;font-size:14px}
+}
+#greeting #clockTime{background:color-mix(in srgb,var(--surface) 50%,transparent);padding:4px 7px 4px 10px;border-radius:0 10px 10px 0}
