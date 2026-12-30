@@ -499,7 +499,6 @@ dialog label{margin:15px 0 7px}dialog label input{margin-top:5px}
 .easy button,#applyRest{width:100%;min-height:44px;background:#ffcf51;color:#172133;border-radius:12px;font-weight:750;padding:9px;white-space:normal}
 #restAction,#applyRest{margin-top:6px}
 #restResult{display:block;white-space:pre-line}
-#nightTool summary{cursor:pointer;padding:8px 0;font-weight:700}
 #quickInfo:empty,#nightResult:empty{display:none}
 #wx{display:inline-flex;align-items:center;background:#181633b8;border:1px solid #ffffff55;border-radius:22px;color:white;font-size:.83rem;padding:6px 10px;min-height:34px;max-width:100%;letter-spacing:0;text-transform:none;line-height:1.35}
 #weather{overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
@@ -1007,7 +1006,6 @@ footer a{color:var(--muted)}
 #shiftTip small{color:var(--accent);letter-spacing:.06em}
 #shiftTip:disabled{opacity:1}
 #periodProgress{width:100%;height:5px;accent-color:var(--accent)}
-#deltaPay{display:flex;justify-content:space-between;gap:10px;font-size:1rem}
 #periodNote{font-size:.9rem;color:var(--muted)}
 .yearBars span:last-child:before{background:var(--fg)}
 .yearBars span.current:before{background:var(--accent)}
@@ -1092,3 +1090,9 @@ footer a{color:var(--muted)}
 #greeting #shiftTip{border:0;padding:4px 0;font-size:.9rem}
 #greeting .sky canvas{pointer-events:none}
 #greeting .sky{display:block}#greeting .heroText{width:100%}#greeting #shiftTip{position:relative;z-index:1}
+#rcBody[hidden]{display:none!important}
+.rcMonths,.rcPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rcMonths select{min-width:0;width:100%;padding-inline:6px}
+#rcResults small{display:block;color:var(--muted);margin:12px 0 3px}
+.rcPair{border-bottom:1px solid var(--line);padding-bottom:9px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#rcResults .line{flex-wrap:wrap}
