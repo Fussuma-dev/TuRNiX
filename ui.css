@@ -906,25 +906,12 @@ body:has(#morePage.active) #serviceCard{margin-top:4px}
 #nameHint{color:var(--muted);font-size:.78rem}
 :root[data-shiki]:not([data-shiki=classic]) body :is(#saveSettings,#welcomeStart,#quickStart,#firstLanguage button[aria-pressed=true]){background:var(--deep);color:white}
 :root[data-shiki]:not([data-shiki=classic]) .rail .tools #quickTheme{color:var(--glow)}
-.motionRow{display:flex;align-items:center;gap:9px;min-height:44px;margin:4px 0 0;cursor:pointer}
-.motionRow input{width:20px;height:20px;accent-color:var(--deep)}
 .shikiFx{pointer-events:none;overflow:hidden;position:absolute;inset:0;contain:paint}
 @media(max-width:880px){header:has(.shikiFx) .rail{position:relative;z-index:1}}
 @media(min-width:881px){
  :root[data-shiki]:not([data-shiki=classic]) :is(#greeting,.monthly,.yearly,#plansPage,#morePage):before{display:none}
  .shikiFx{position:relative;aspect-ratio:405/125;margin-bottom:10px;border-radius:10px;background:var(--scene)}
 }
-.shikiFx i{position:absolute;top:-17px;width:var(--size);height:var(--size);background:#fff;border-radius:50%;box-shadow:0 0 4px #ffffff90;animation:shikiFall var(--dur) var(--delay) linear infinite}
-[data-shiki=spring] .shikiFx i{background:linear-gradient(110deg,#fff6f4,#ff9ab4);border-radius:90% 0 80% 20%;height:calc(var(--size)*.7);filter:drop-shadow(0 1px 1px #9e1a4a55)}
-[data-shiki=autumn] .shikiFx i{clip-path:polygon(50% 0,61% 32%,87% 13%,79% 43%,100% 39%,78% 68%,91% 73%,54% 79%,50% 100%,46% 79%,9% 73%,22% 68%,0 39%,21% 43%,13% 13%,39% 32%);background:#c7300a}
-[data-shiki=autumn] .shikiFx i:nth-child(odd){background:#ffbd36}
-[data-shiki=summer] .shikiFx:before{content:"";position:absolute;inset:0;background:conic-gradient(from 0deg at 74% -25%,transparent 173deg,#fffac392 178deg,transparent 180deg 186deg,#fff6b385 193deg,transparent 196deg 202deg,#fff9b891 206deg,transparent 212deg);animation:shikiRays 5s ease-in-out infinite alternate}
-[data-shiki=summer] .shikiFx i{clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation-name:shikiShine}
-@keyframes shikiRays{from{opacity:.2;transform:translateX(-3%)}to{opacity:.85;transform:translateX(4%)}}
-@keyframes shikiShine{0%,40%,100%{opacity:0;transform:scale(.25)}70%{opacity:1;transform:scale(1.15)}}
-@keyframes shikiFall{0%{transform:translateY(0) rotate(0);opacity:0}25%{transform:translate(var(--drift),10cqw) rotate(95deg);opacity:.95}66%{transform:translate(0,24cqw) rotate(236deg);opacity:.87}100%{transform:translate(var(--drift),38cqw) rotate(365deg);opacity:.1}}
-.shikiFx{container-type:inline-size}
-.pauseScene .shikiFx i,.pauseScene .shikiFx:before{animation-play-state:paused}
 /* Sunday-first compact calendar */
 @media screen and (max-width:880px){
  :root[data-shiki]:not([data-shiki=classic]) body:has(#calendarPage.active) header{aspect-ratio:405/154;max-height:19dvh}
@@ -1076,3 +1063,32 @@ footer a{color:var(--muted)}
 #shiftTip span{min-width:0}
 #quote{min-height:44px}
 @media(max-height:720px) and (max-width:880px){#greeting #wx{min-height:22px}#greeting .sky{margin-bottom:0;padding-bottom:1px}}
+#shiftColors{border-top:1px solid var(--line);margin-top:12px;padding-top:6px}
+#colorTitle{font-weight:700;padding:10px 0;cursor:pointer}
+#paletteRows>div{display:grid;grid-template-columns:auto repeat(6,1fr);align-items:center;margin-bottom:10px}
+#paletteRows strong{grid-column:1/-1;display:flex;gap:9px;align-items:center;padding:6px 0}
+#paletteRows button{min-width:0;height:42px;padding:0;border:0;background:none;display:grid;place-items:center;color:var(--fg)}
+#paletteRows button:first-of-type{font-size:13px;border:1px solid var(--line);border-radius:12px;height:34px;padding:0 6px;margin-right:4px}
+#paletteRows button:first-of-type[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+#paletteRows button[aria-label]::before{content:"";width:23px;height:23px;background:var(--chip);border-radius:50%}
+#paletteRows button[aria-label][aria-pressed=true]::before{content:"✓";color:var(--bg);font-weight:bold;outline:2px solid var(--fg);outline-offset:2px}
+:root.custom-day :is(#days .day[data-type=day]:not(.other) .ic,#shiftLegend [data-type=day] .ic,#shiftNow[data-shift=day] .ic:first-child,#shiftIcon[data-type=day] .ic){color:var(--user-day)!important}
+:root.custom-day .mini-day{--rim:var(--user-day)!important}
+:root.custom-night :is(#days .day[data-type=night]:not(.other) .ic,#shiftLegend [data-type=night] .ic,#shiftNow[data-shift=night] .ic:first-child,#shiftIcon[data-type=night] .ic){color:var(--user-night)!important}
+:root.custom-night .mini-night{--rim:var(--user-night)!important}
+:root.custom-off :is(#days .day[data-type=off]:not(.other) .ic,#shiftLegend [data-type=off] .ic,#shiftNow[data-shift=off] .ic:first-child,#shiftIcon[data-type=off] .ic){color:var(--user-off)!important}
+:root.custom-off .mini-off{--rim:var(--user-off)!important}
+@media(max-width:880px){
+ .shikiFx:not(header .shikiFx){display:none}
+ #greeting{overflow:visible}
+ #greeting .sky{--photo:var(--picture-height,32vw);margin:calc(-1 * var(--photo) - 6px) calc(50% - 50vw) 0;padding:calc(var(--photo) - 30px) max(14px,50vw - 50%) 4px;pointer-events:none;background:linear-gradient(transparent max(32px,var(--photo) - 59px),color-mix(in srgb,var(--bg) 84%,transparent) calc(var(--photo) - 24px),var(--bg) var(--photo))}
+ #greeting :is(#shiftTip,#wx){pointer-events:auto}
+}
+@media(min-width:881px){
+ header>.shikiFx{display:none}
+ #greeting .sky{padding:26% 12px 5px;border-radius:12px;background:linear-gradient(transparent 52%,var(--bg) 80%),var(--panorama) 1% .4%/309.6% 1015% no-repeat}
+}
+#greeting .sky .art,#greeting .sky:after{display:none}
+#greeting #shiftTip{border:0;padding:4px 0;font-size:.9rem}
+#greeting .sky canvas{pointer-events:none}
+#greeting .sky{display:block}#greeting .heroText{width:100%}#greeting #shiftTip{position:relative;z-index:1}
